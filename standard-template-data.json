@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-12-03T06:07:46.146821950Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-12-03T06:08:05.701197360Z",
     "templateType": "trip_c2",
     "propertyId": "6621af94-35a7-4359-bc51-b75b59d4dcb6",
     "homepageId": "01a20d3c-f424-7c21-a3e5-b1942d2f1065"
@@ -1774,9 +1774,9 @@
       },
       "theme": {
         "font": {
+          "koMain": null,
           "koSub": null,
-          "enMain": null,
-          "koMain": null
+          "enMain": null
         },
         "color": null
       },
@@ -1838,8 +1838,7 @@
             "category": "property_exterior"
           }
         ],
-        "nameEn": "516glamcaravan",
-        "description": "여유로움과 편안함이 있는곳,\n당신만을 위한 특별한 휴식 공간\n가평 애견동반 516 글램 카라반입니다."
+        "nameEn": "516glamcaravan"
       },
       "roomtypes": [
         {
